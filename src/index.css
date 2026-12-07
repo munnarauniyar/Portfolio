@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0b10;
+  --color-surface: #14141c;
+  --color-accent: #8b5cf6;
+  /* purple, matches your Almirah theme */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-bg text-gray-200 antialiased;
+}
