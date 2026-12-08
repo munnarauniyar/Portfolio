@@ -1,10 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg: #0b0b10;
-  --color-surface: #14141c;
-  --color-accent: #8b5cf6;
-  /* purple, matches your Almirah theme */
+  --color-bg: #0a0f0d;
+  --color-surface: #111815;
+  --color-line: #1f2a25;
+  --color-text: #d5ded9;
+  --color-muted: #7d8b84;
+  --color-accent: #3ddc84;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
 html {
@@ -12,5 +15,24 @@ html {
 }
 
 body {
-  @apply bg-bg text-gray-200 antialiased;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-mono);
 }
+
+    --animate-marquee: marquee 30s linear infinite;
+  
+    @keyframes marquee {
+      from {
+        transform: translateX(0);
+      }
+  
+      to {
+        transform: translateX(-50%);
+      }
+    
+            .dot-grid {
+              background-image: radial-gradient(var(--color-line) 1px, transparent 1px);
+              background-size: 24px 24px;
+            }
+          }
